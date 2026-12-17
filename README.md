@@ -1,1 +1,17 @@
-# estudos-ads
+# Estudos de ADS 📚
+
+Recapitulação das disciplinas de Análise e Desenvolvimento de Sistemas (UniCV),
+com o método: vídeo curto + prática + explicação com as próprias palavras.
+
+## Disciplinas em recapitulação
+- **Arquitetura e Organização de Computadores** — como o computador funciona por dentro
+- **Fundamentos de Redes de Computadores** — como os computadores conversam
+- **Programação para Internet (PHP)** — como o site responde
+- **HTML e CSS** — construção de páginas web
+
+## Anotações
+- [Dia 1 — Arquitetura: Von Neumann](dia-01-arquitetura-anotacoes.md)
+
+## Cronograma
+4 semanas, 1 hora por dia, 5 dias por semana, alternando as disciplinas.
+Cada dia de estudo vira um arquivo novo aqui.
