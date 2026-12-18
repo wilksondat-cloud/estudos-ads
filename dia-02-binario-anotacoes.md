@@ -22,13 +22,13 @@ Versão leve de hoje:
 - 25 em binário: **11001** (16 + 8 + 1)
 - 1010 em decimal: **10** (8 + 2)
 
-Para aquecer no próximo estudo:
-- 5 em binário: ______
-- 42 em binário: ______
-- 100 em binário: ______
-- 111 em decimal: ______
-- 11111 em decimal: ______
-- 100000 em decimal: ______
+Feitas na mesma noite, porque gostei do método:
+- 5 em binário: **101** (4 + 1)
+- 42 em binário: **101010** (32 + 8 + 2)
+- 100 em binário: **1100100** (64 + 32 + 4)
+- 111 em decimal: **7** (4 + 2 + 1)
+- 11111 em decimal: **7** (4 + 2 + 1)
+- 100000 em decimal: **32**
 
 ## Com minhas palavras
 Por que o computador usa só 0 e 1?
