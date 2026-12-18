@@ -27,7 +27,7 @@ Feitas na mesma noite, porque gostei do método:
 - 42 em binário: **101010** (32 + 8 + 2)
 - 100 em binário: **1100100** (64 + 32 + 4)
 - 111 em decimal: **7** (4 + 2 + 1)
-- 11111 em decimal: **7** (4 + 2 + 1)
+- 11111 em decimal: **31** (16 + 8 + 4 + 2 + 1)
 - 100000 em decimal: **32**
 
 ## Com minhas palavras
