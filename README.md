@@ -15,3 +15,5 @@ com o método: vídeo curto + prática + explicação com as próprias palavras.
 ## Cronograma
 4 semanas, 1 hora por dia, 5 dias por semana, alternando as disciplinas.
 Cada dia de estudo vira um arquivo novo aqui.
+- [Dia 2 — Arquitetura: sistema binário](dia-02-binario-anotacoes.md)
+  ## Anotações do dia 2 aprendendo a conversão para binário
