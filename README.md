@@ -13,7 +13,7 @@ com o método: vídeo curto + prática + explicação com as próprias palavras.
 - [Dia 1 — Arquitetura: Von Neumann](dia-01-arquitetura-anotacoes.md)
 - [Dia 2 — Arquitetura: sistema binário](dia-02-binario-anotacoes.md)
 - [Dia 3 — Redes: LAN, MAN, WAN, internet, intranet e extranet](dia-03-redes-anotacoes.md)
-- [Dia 5 — Lógica digital: portas e tabela verdade (dia-05-logica-digital.md)
+- [Dia 5 — Lógica digital: portas e tabela verdade](dia-05-logica-digital.md)
 ## Cronograma
 4 semanas, 1 hora por dia, 5 dias por semana, alternando as disciplinas.
 Cada dia de estudo vira um arquivo novo aqui.
